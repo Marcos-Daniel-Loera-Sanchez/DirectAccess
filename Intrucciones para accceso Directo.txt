@@ -1,0 +1,101 @@
+1. Inicio del Programa
+
+Ejecuta la aplicación.
+
+Al iniciar, el DataGridView aparece vacío si aún no existe información almacenada.
+
+Asegúrate de que los campos ID, Name y Age estén visibles.
+
+2. Crear el Archivo
+
+Paso obligatorio antes de cualquier operación
+
+Presiona el botón Create.
+
+El sistema crea el archivo binario datos.dat si no existe.
+
+Aparecerá el mensaje:
+“Archivo creado”
+
+ Si el archivo ya existe, no se borra la información previa.
+
+3. Agregar un Registro (Add)
+
+Escribe los datos en los campos:
+
+ID → número entero único
+
+Name → nombre del registro
+
+Age → edad
+
+Presiona el botón Add.
+
+El registro se guarda al final del archivo.
+
+El DataGridView se actualiza automáticamente mostrando el nuevo registro.
+
+ No dejar campos vacíos ni ingresar letras en campos numéricos.
+
+4. Buscar un Registro (Search)
+
+Escribe el ID del registro que deseas buscar.
+
+Presiona el botón Search.
+
+Si el registro existe:
+
+Se muestran los datos en los TextBox
+
+La fila correspondiente se selecciona en el DataGridView
+
+Si no existe:
+
+Se muestra el mensaje “Registro no encontrado”
+
+5. Modificar un Registro (Update)
+
+Busca primero el registro con Search.
+
+Cambia los datos en Name y/o Age.
+
+Presiona Update.
+
+El registro se sobrescribe en su misma posición.
+
+El DataGridView se actualiza.
+
+El ID no debe cambiarse.
+
+6. Eliminar un Registro (Delete)
+
+Busca el registro por ID.
+
+Presiona el botón Delete.
+
+El sistema marca el registro como eliminado.
+
+El registro deja de mostrarse en el DataGridView.
+
+ La eliminación es lógica, no física.
+
+7. Guardar Cambios
+
+ El guardado se realiza automáticamente en cada operación
+No es necesario presionar un botón adicional para guardar.
+
+8. Reglas Importantes
+
+El botón Create debe usarse antes de agregar registros
+
+Los ID deben ser únicos
+
+No modificar el archivo manualmente
+
+Los registros eliminados no se muestran, pero permanecen en el archivo
+
+9. Cierre del Programa
+
+Los datos quedan guardados automáticamente.
+
+Al volver a abrir el programa presionar nuevamente Create para cargar los registros nuevamente en el DataGridView.
